@@ -2,11 +2,16 @@ package com.company.ems.util;
 
 public class DatabaseConnection {
 
-    private DatabaseConnection() {
-        // private constructor
-    }
+    private static boolean connected = false;
+
+    private DatabaseConnection() {}
 
     public static void connect() {
-        System.out.println("Database connected");
+        if (!connected) {
+            System.out.println("Connecting to database...");
+            connected = true;
+            System.out.println("Database connected successfully.");
+        }
     }
 }
+
