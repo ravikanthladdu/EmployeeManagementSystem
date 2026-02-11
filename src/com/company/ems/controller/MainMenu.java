@@ -72,10 +72,12 @@ public class MainMenu {
                     double base = sc.nextDouble();
                     System.out.print("Attendance Days: ");
                     int days = sc.nextInt();
-                    double allowances=sc.nextDouble();
+
                     System.out.print("Allowances: ");
-                    double deductions = sc.nextDouble();
+                    double allowances=sc.nextDouble();
+
                     System.out.print("Deductions: ");
+                    double deductions = sc.nextDouble();
                     double finalSalary = payrollService.calculateSalary(base, days, allowances, deductions);
                     payrollService.generatePayroll(finalSalary);
                     break;

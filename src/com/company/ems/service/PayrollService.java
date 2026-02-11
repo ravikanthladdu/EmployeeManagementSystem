@@ -1,5 +1,7 @@
 package com.company.ems.service;
 
+import static java.lang.Math.round;
+
 public class PayrollService {
 
     /*public double calculateSalary(double baseSalary, int attendanceDays,double allowances,
@@ -32,7 +34,7 @@ public class PayrollService {
 
 
     public void generatePayroll(double salary) {
-        System.out.println("Generated Salary: " + salary);
+        System.out.println("Generated Salary: " + round(salary));
     }
 
 }
