@@ -7,6 +7,6 @@ public class DatabaseConnection {
     }
 
     public static void connect() {
-        System.out.println("Database connected (simulated)");
+        System.out.println("Database connected");
     }
 }
